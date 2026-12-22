@@ -1,4 +1,4 @@
-<a href="https://saharshkumar7.github.io"><img src="https://raw.githubusercontent.com/saharshkumar7/saharshkumar7/main/header.svg?v=9" width="100%" alt="Saharsh Kumar, with nine illustrated project stamps"/></a>
+<a href="https://saharshkumar7.github.io"><img src="https://raw.githubusercontent.com/saharshkumar7/saharshkumar7/main/header.svg?v=10" width="100%" alt="Saharsh Kumar, with nine illustrated project stamps"/></a>
 
 I'm a student developer from India. I build apps that catch scam calls, read medicine labels aloud and make school gates safer. Most of them run on your own device, and several speak Hindi.
 
