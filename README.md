@@ -8,11 +8,12 @@ I'm a student developer from India. I build apps that catch scam calls, read med
 <a href="https://www.linkedin.com/in/saharshkumar7"><img src="https://raw.githubusercontent.com/saharshkumar7/saharshkumar7/main/assets/linkedin.svg" height="44" alt="LinkedIn"/></a>
 </p>
 
-## Nine projects, one sheet
+## Ten projects, one sheet
 
-Every stamp opens the live app. The last one opens a blank postcard.
+Every stamp opens the live app.
 
 <p align="center">
+<a href="https://saharshkumar7.github.io/moleprint/"><img src="https://raw.githubusercontent.com/saharshkumar7/saharshkumar7/main/assets/moleprint.webp" width="19%" alt="Moleprint: finds whose copy of an exam paper leaked"/></a>
 <a href="https://saharshkumar7.github.io/freelunch/"><img src="https://raw.githubusercontent.com/saharshkumar7/saharshkumar7/main/assets/freelunch.webp" width="19%" alt="Freelunch: Finds the loop in your coupons, refunds and points that gives away free money, and proves the fix"/></a>
 <a href="https://saharshkumar7.github.io/originlock/"><img src="https://raw.githubusercontent.com/saharshkumar7/saharshkumar7/main/assets/originlock.webp" width="19%" alt="OriginLock: Firewall for AI agents. Checks who supplied the address and whose data is inside"/></a>
 <a href="https://saharshkumar7.github.io/Rakshak-v2/"><img src="https://raw.githubusercontent.com/saharshkumar7/saharshkumar7/main/assets/rakshak-v2.webp" width="19%" alt="Rakshak: Catches scam calls, messages, links and UPI codes, then says so aloud"/></a>
@@ -22,11 +23,11 @@ Every stamp opens the live app. The last one opens a blank postcard.
 <a href="https://saharshkumar7.github.io/khadya-disha/"><img src="https://raw.githubusercontent.com/saharshkumar7/saharshkumar7/main/assets/khadya-disha.webp" width="19%" alt="Khadya Disha: Voice guide to the right FSSAI food licence"/></a>
 <a href="https://saharshkumar7.github.io/MoneyWise/"><img src="https://raw.githubusercontent.com/saharshkumar7/saharshkumar7/main/assets/moneywise.webp" width="19%" alt="MoneyWise: Pocket money tracker that understands plain words"/></a>
 <a href="https://saharshkumar7.github.io/Apple-at-50/"><img src="https://raw.githubusercontent.com/saharshkumar7/saharshkumar7/main/assets/apple-at-50.webp" width="19%" alt="Apple at 50: Fifty years of Apple, told through scroll. Unofficial fan project"/></a>
-<a href="https://saharshkumar7.github.io/#contact"><img src="https://raw.githubusercontent.com/saharshkumar7/saharshkumar7/main/assets/your-idea.webp" width="19%" alt="Your idea? Write to me"/></a>
 </p>
 
 | Project | What it does | Built with | |
 |:--|:--|:--|:--|
+| **Moleprint** | Finds whose copy of an exam paper leaked, from a phone photo | TypeScript, computer vision | [Open](https://saharshkumar7.github.io/moleprint/) · [Code](https://github.com/saharshkumar7/moleprint) |
 | **Freelunch** | Finds the loop in your coupons, refunds and points that gives away free money, and proves the fix | TypeScript, linear programming | [Open](https://saharshkumar7.github.io/freelunch/) · [Code](https://github.com/saharshkumar7/freelunch) |
 | **OriginLock** | Firewall for AI agents. Checks who supplied the address and whose data is inside | JavaScript, Node, MCP | [Open](https://saharshkumar7.github.io/originlock/) · [Code](https://github.com/saharshkumar7/originlock) |
 | **Rakshak** | Catches scam calls, messages, links and UPI codes, then says so aloud | JavaScript, WebGL, Android, Windows | [Open](https://saharshkumar7.github.io/Rakshak-v2/) · [Code](https://github.com/saharshkumar7/Rakshak-v2) |
