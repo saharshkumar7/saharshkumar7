@@ -1,54 +1,51 @@
-<a href="https://saharshkumar7.github.io"><img src="https://raw.githubusercontent.com/saharshkumar7/saharshkumar7/main/header.svg?v=6" alt="Saharsh Kumar: I build AI that protects people" width="100%"/></a>
+<a href="https://saharshkumar7.github.io"><img src="https://raw.githubusercontent.com/saharshkumar7/saharshkumar7/main/header.svg?v=7" width="100%" alt="Saharsh Kumar, with eight illustrated project stamps"/></a>
 
-<p align="center">
-<a href="https://saharshkumar7.github.io"><img src="https://img.shields.io/badge/Portfolio-Open_the_site-8b5cf6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-<a href="https://www.linkedin.com/in/saharshkumar7"><img src="https://img.shields.io/badge/LinkedIn-saharshkumar7-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
-<a href="mailto:saharshkumar92@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+I'm a student developer from India. I build apps that catch scam calls, read medicine labels aloud and make school gates safer. Most of them run on your own device, and several speak Hindi.
+
+<p>
+<a href="https://saharshkumar7.github.io"><img src="https://raw.githubusercontent.com/saharshkumar7/saharshkumar7/main/assets/site.svg" height="44" alt="Open my portfolio"/></a>
+<a href="mailto:saharshkumar92@gmail.com"><img src="https://raw.githubusercontent.com/saharshkumar7/saharshkumar7/main/assets/mail.svg" height="44" alt="Send a postcard (email)"/></a>
+<a href="https://www.linkedin.com/in/saharshkumar7"><img src="https://raw.githubusercontent.com/saharshkumar7/saharshkumar7/main/assets/linkedin.svg" height="44" alt="LinkedIn"/></a>
 </p>
 
-<img src="https://raw.githubusercontent.com/saharshkumar7/saharshkumar7/main/assets/terminal.svg?v=5" alt="Student developer from India working on AI/ML, web and app development, and robotics" width="100%"/>
+## Eight projects, one sheet
 
-<img src="https://raw.githubusercontent.com/saharshkumar7/saharshkumar7/main/assets/s1.svg?v=5" alt="AI Security" width="100%"/>
-
-<p align="center">
-<a href="https://saharshkumar7.github.io/originlock/"><img src="https://raw.githubusercontent.com/saharshkumar7/saharshkumar7/main/assets/originlock.svg?v=5" alt="OriginLock: A data-flow firewall for AI agents. Blocks a tool call when a stranger chose where your private data goes." width="49%"/></a>
-<a href="https://saharshkumar7.github.io/Rakshak-v2/"><img src="https://raw.githubusercontent.com/saharshkumar7/saharshkumar7/main/assets/rakshak-v2.svg?v=5" alt="Rakshak: Free AI shield against scam calls, phishing links, fake UPI QR codes and expired medicine. Hindi + English." width="49%"/></a>
-</p>
-<p align="center"><sub><b>OriginLock</b> · <a href="https://saharshkumar7.github.io/originlock/">Live app</a> · <a href="https://github.com/saharshkumar7/originlock">Code</a> &nbsp;│&nbsp; <b>Rakshak</b> · <a href="https://saharshkumar7.github.io/Rakshak-v2/">Live app</a> · <a href="https://github.com/saharshkumar7/Rakshak-v2">Code</a> · <a href="https://saharshkumar7.github.io/Rakshak/">v1</a></sub></p>
-
-<img src="https://raw.githubusercontent.com/saharshkumar7/saharshkumar7/main/assets/s2.svg?v=5" alt="Computer Vision" width="100%"/>
+Every stamp opens the live app.
 
 <p align="center">
-<a href="https://saharshkumar7.github.io/halfsecond/"><img src="https://raw.githubusercontent.com/saharshkumar7/saharshkumar7/main/assets/halfsecond.svg?v=5" alt="HalfSecond: Film a school gate and find every near-miss between people and vehicles. The video never leaves your phone." width="49%"/></a>
-<a href="https://saharshkumar7.github.io/LabelLens/"><img src="https://raw.githubusercontent.com/saharshkumar7/saharshkumar7/main/assets/labellens.svg?v=5" alt="LabelLens: Reads medicine strips and food labels aloud: expiry dates, hidden sugar and additives. Works offline." width="49%"/></a>
+<a href="https://saharshkumar7.github.io/originlock/"><img src="https://raw.githubusercontent.com/saharshkumar7/saharshkumar7/main/assets/originlock.webp" width="24%" alt="OriginLock: Firewall for AI agents. Checks who supplied the address and whose data is inside"/></a>
+<a href="https://saharshkumar7.github.io/Rakshak-v2/"><img src="https://raw.githubusercontent.com/saharshkumar7/saharshkumar7/main/assets/rakshak-v2.webp" width="24%" alt="Rakshak: Catches scam calls, messages, links and UPI codes, then says so aloud"/></a>
+<a href="https://saharshkumar7.github.io/halfsecond/"><img src="https://raw.githubusercontent.com/saharshkumar7/saharshkumar7/main/assets/halfsecond.webp" width="24%" alt="HalfSecond: Finds near-misses between people and vehicles at a school gate"/></a>
+<a href="https://saharshkumar7.github.io/LabelLens/"><img src="https://raw.githubusercontent.com/saharshkumar7/saharshkumar7/main/assets/labellens.webp" width="24%" alt="LabelLens: Reads the tiny print on medicine and food, in Hindi or English"/></a>
+<a href="https://saharshkumar7.github.io/RxMunshi/"><img src="https://raw.githubusercontent.com/saharshkumar7/saharshkumar7/main/assets/rxmunshi.webp" width="24%" alt="RxMunshi: AI clerk for Indian pharmacies that waits for the owner’s approval"/></a>
+<a href="https://saharshkumar7.github.io/khadya-disha/"><img src="https://raw.githubusercontent.com/saharshkumar7/saharshkumar7/main/assets/khadya-disha.webp" width="24%" alt="Khadya Disha: Voice guide to the right FSSAI food licence"/></a>
+<a href="https://saharshkumar7.github.io/MoneyWise/"><img src="https://raw.githubusercontent.com/saharshkumar7/saharshkumar7/main/assets/moneywise.webp" width="24%" alt="MoneyWise: Pocket money tracker that understands plain words"/></a>
+<a href="https://saharshkumar7.github.io/Apple-at-50/"><img src="https://raw.githubusercontent.com/saharshkumar7/saharshkumar7/main/assets/apple-at-50.webp" width="24%" alt="Apple at 50: Fifty years of Apple, told through scroll. Unofficial fan project"/></a>
 </p>
-<p align="center"><sub><b>HalfSecond</b> · <a href="https://saharshkumar7.github.io/halfsecond/">Live app</a> · <a href="https://github.com/saharshkumar7/halfsecond">Code</a> &nbsp;│&nbsp; <b>LabelLens</b> · <a href="https://saharshkumar7.github.io/LabelLens/">Live app</a> · <a href="https://github.com/saharshkumar7/LabelLens">Code</a></sub></p>
 
-<img src="https://raw.githubusercontent.com/saharshkumar7/saharshkumar7/main/assets/s3.svg?v=5" alt="AI for Bharat" width="100%"/>
+| Project | What it does | Built with | |
+|:--|:--|:--|:--|
+| **OriginLock** | Firewall for AI agents. Checks who supplied the address and whose data is inside | JavaScript, Node, MCP | [Open](https://saharshkumar7.github.io/originlock/) · [Code](https://github.com/saharshkumar7/originlock) |
+| **Rakshak** | Catches scam calls, messages, links and UPI codes, then says so aloud | JavaScript, WebGL, Android, Windows | [Open](https://saharshkumar7.github.io/Rakshak-v2/) · [Code](https://github.com/saharshkumar7/Rakshak-v2) |
+| **HalfSecond** | Finds near-misses between people and vehicles at a school gate | TypeScript, YOLOX, ONNX Runtime Web | [Open](https://saharshkumar7.github.io/halfsecond/) · [Code](https://github.com/saharshkumar7/halfsecond) |
+| **LabelLens** | Reads the tiny print on medicine and food, in Hindi or English | JavaScript, OCR, PWA | [Open](https://saharshkumar7.github.io/LabelLens/) · [Code](https://github.com/saharshkumar7/LabelLens) |
+| **RxMunshi** | AI clerk for Indian pharmacies that waits for the owner’s approval | Next.js, Supabase, Gemini | [Open](https://saharshkumar7.github.io/RxMunshi/) · [Code](https://github.com/saharshkumar7/RxMunshi) |
+| **Khadya Disha** | Voice guide to the right FSSAI food licence | Python, Pyodide | [Open](https://saharshkumar7.github.io/khadya-disha/) · [Code](https://github.com/saharshkumar7/khadya-disha) |
+| **MoneyWise** | Pocket money tracker that understands plain words | React, TypeScript, Tailwind | [Open](https://saharshkumar7.github.io/MoneyWise/) · [Code](https://github.com/saharshkumar7/MoneyWise) |
+| **Apple at 50** | Fifty years of Apple, told through scroll. Unofficial fan project | HTML, CSS, JavaScript | [Open](https://saharshkumar7.github.io/Apple-at-50/) · [Code](https://github.com/saharshkumar7/Apple-at-50) |
 
-<p align="center">
-<a href="https://saharshkumar7.github.io/RxMunshi/"><img src="https://raw.githubusercontent.com/saharshkumar7/saharshkumar7/main/assets/rxmunshi.svg?v=5" alt="RxMunshi: Approval-gated AI munshi for Indian pharmacies: expiry money, H1 register, refills and bill checks." width="49%"/></a>
-<a href="https://saharshkumar7.github.io/khadya-disha/"><img src="https://raw.githubusercontent.com/saharshkumar7/saharshkumar7/main/assets/khadya-disha.svg?v=5" alt="Khadya Disha: Voice-first guide to an FSSAI food licence in Hindi, Hinglish and English. Built for EY Techathon 7.0." width="49%"/></a>
-</p>
-<p align="center"><sub><b>RxMunshi</b> · <a href="https://saharshkumar7.github.io/RxMunshi/">Live app</a> · <a href="https://github.com/saharshkumar7/RxMunshi">Code</a> &nbsp;│&nbsp; <b>Khadya Disha</b> · <a href="https://saharshkumar7.github.io/khadya-disha/">Live app</a> · <a href="https://github.com/saharshkumar7/khadya-disha">Code</a></sub></p>
+The first version of Rakshak is [still online](https://saharshkumar7.github.io/Rakshak/) too.
 
-<img src="https://raw.githubusercontent.com/saharshkumar7/saharshkumar7/main/assets/s4.svg?v=5" alt="Web &amp; Product" width="100%"/>
+## How I build
 
-<p align="center">
-<a href="https://saharshkumar7.github.io/MoneyWise/"><img src="https://raw.githubusercontent.com/saharshkumar7/saharshkumar7/main/assets/moneywise.svg?v=5" alt="MoneyWise: Pocket money and savings tracker for students. Type “85 momos snacks yesterday” and it is logged." width="49%"/></a>
-<a href="https://saharshkumar7.github.io/Apple-at-50/"><img src="https://raw.githubusercontent.com/saharshkumar7/saharshkumar7/main/assets/apple-at-50.svg?v=5" alt="Apple at 50: Cinematic scroll-driven concept site with a 3D try-on studio, in plain JS. Unofficial fan project." width="49%"/></a>
-</p>
-<p align="center"><sub><b>MoneyWise</b> · <a href="https://saharshkumar7.github.io/MoneyWise/">Live app</a> · <a href="https://github.com/saharshkumar7/MoneyWise">Code</a> &nbsp;│&nbsp; <b>Apple at 50</b> · <a href="https://saharshkumar7.github.io/Apple-at-50/">Live app</a> · <a href="https://github.com/saharshkumar7/Apple-at-50">Code</a></sub></p>
+- **On your device.** HalfSecond and LabelLens keep your videos and photos on your phone.
+- **In your language.** Rakshak, LabelLens and Khadya Disha talk, in Hindi and English.
+- **With reasons.** You see the scam phrase, the clause or the blocked address behind a verdict.
+- **With a person in charge.** RxMunshi drafts a claim, and the owner decides.
 
-<img src="https://raw.githubusercontent.com/saharshkumar7/saharshkumar7/main/assets/s5.svg?v=5" alt="Stack and activity" width="100%"/>
-
-<p align="center"><img src="https://skillicons.dev/icons?i=ts,js,python,react,nextjs,nodejs,tailwind,supabase,postgres,html,css,vite,vitest,git,github,githubactions&perline=16" alt="TypeScript, JavaScript, Python, React, Next.js, Node.js, Tailwind, Supabase, PostgreSQL, HTML, CSS, Vite, Vitest, Git, GitHub Actions"/></p>
-
-<img src="https://raw.githubusercontent.com/saharshkumar7/saharshkumar7/main/assets/languages.svg?v=5" alt="Languages: TypeScript 32%, JavaScript 29%, CSS 15%, Python 14%, HTML 8%, PLpgSQL 1%" width="100%"/>
+<img src="https://raw.githubusercontent.com/saharshkumar7/saharshkumar7/main/assets/languages.svg?v=7" width="100%" alt="Languages: TypeScript 32%, JavaScript 29%, CSS 15%, Python 14%, HTML 8%, Other 2%"/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saharshkumar7/saharshkumar7/output/snake-dark.svg"/>
-  <img src="https://raw.githubusercontent.com/saharshkumar7/saharshkumar7/output/snake.svg" alt="Snake eating my contribution graph" width="100%"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saharshkumar7/saharshkumar7/output/snake-dark.svg?v=7"/>
+  <img src="https://raw.githubusercontent.com/saharshkumar7/saharshkumar7/output/snake.svg?v=7" width="100%" alt="A snake eating my contribution graph"/>
 </picture>
-
-<a href="https://saharshkumar7.github.io/#contact"><img src="https://raw.githubusercontent.com/saharshkumar7/saharshkumar7/main/assets/footer.svg?v=5" alt="Let&#x27;s build something" width="100%"/></a>
