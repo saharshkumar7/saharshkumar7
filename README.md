@@ -1,4 +1,4 @@
-<a href="https://saharshkumar7.github.io"><img src="https://raw.githubusercontent.com/saharshkumar7/saharshkumar7/main/header.svg?v=5" alt="Saharsh Kumar: I build AI that protects people" width="100%"/></a>
+<a href="https://saharshkumar7.github.io"><img src="https://raw.githubusercontent.com/saharshkumar7/saharshkumar7/main/header.svg?v=6" alt="Saharsh Kumar: I build AI that protects people" width="100%"/></a>
 
 <p align="center">
 <a href="https://saharshkumar7.github.io"><img src="https://img.shields.io/badge/Portfolio-Open_the_site-8b5cf6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
