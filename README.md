@@ -1,4 +1,4 @@
-<a href="https://saharshkumar7.github.io"><img src="https://raw.githubusercontent.com/saharshkumar7/saharshkumar7/main/header.svg?v=13" width="100%" alt="Saharsh Kumar, with twelve illustrated project stamps"/></a>
+<a href="https://saharshkumar7.github.io"><img src="https://raw.githubusercontent.com/saharshkumar7/saharshkumar7/main/header.svg?v=14" width="100%" alt="Saharsh Kumar, with thirteen illustrated project stamps"/></a>
 
 I'm a student developer from India. I build apps that catch scam calls, read medicine labels aloud and make school gates safer. Most of them run on your own device, and several speak Hindi.
 
@@ -8,11 +8,12 @@ I'm a student developer from India. I build apps that catch scam calls, read med
 <a href="https://www.linkedin.com/in/saharshkumar7"><img src="https://raw.githubusercontent.com/saharshkumar7/saharshkumar7/main/assets/linkedin.svg" height="44" alt="LinkedIn"/></a>
 </p>
 
-## Twelve projects, one sheet
+## Thirteen projects, one sheet
 
 Every stamp opens the live app.
 
 <p align="center">
+<a href="https://saharshkumar7.github.io/raillens-procureai/"><img src="https://raw.githubusercontent.com/saharshkumar7/saharshkumar7/main/assets/raillens-procureai.webp" width="24%" alt="RailLens ProcureAI, railway supplier quote comparison and freight analysis"/></a>
 <a href="https://saharshkumar7.github.io/moleprint/"><img src="https://raw.githubusercontent.com/saharshkumar7/saharshkumar7/main/assets/moleprint.webp" width="24%" alt="Moleprint: finds whose copy of an exam paper leaked"/></a>
 <a href="https://akshatinnovate-png.github.io/KinShield/"><img src="https://raw.githubusercontent.com/saharshkumar7/saharshkumar7/main/assets/kinshield.webp" width="24%" alt="KinShield: a family shield against cyber fraud"/></a>
 <a href="https://saharshkumar7.github.io/freelunch/"><img src="https://raw.githubusercontent.com/saharshkumar7/saharshkumar7/main/assets/freelunch.webp" width="24%" alt="Freelunch: Finds the loop in your coupons, refunds and points that gives away free money, and proves the fix"/></a>
@@ -31,6 +32,7 @@ Every stamp opens the live app.
 | Project | What it does | Built with | |
 |:--|:--|:--|:--|
 | **BabelControl** | Cross-lingual AI Control benchmark & local runtime defense across Indic scripts and Romanized code-mixing | Python, ONNX, AST, strace | [Open](https://saharshkumar7.github.io/babelcontrol/) · [Code](https://github.com/saharshkumar7/babelcontrol) |
+| **RailLens ProcureAI** | Compare railway supplier quotes, verify terms against their sources, and see when freight changes the ranking. | Python, JavaScript | [Open](https://saharshkumar7.github.io/raillens-procureai/) · [Code](https://github.com/saharshkumar7/raillens-procureai) |
 | **Moleprint** | Finds whose copy of an exam paper leaked, from a phone photo | TypeScript, computer vision | [Open](https://saharshkumar7.github.io/moleprint/) · [Code](https://github.com/saharshkumar7/moleprint) |
 | **KinShield** | A family and their bank as one shield against cyber fraud. Team project with Akshat Sarkar and Aarush | Python, JavaScript, Rust | [Open](https://akshatinnovate-png.github.io/KinShield/) · [Code](https://github.com/akshatinnovate-png/KinShield) |
 | **Freelunch** | Finds the loop in your coupons, refunds and points that gives away free money, and proves the fix | TypeScript, linear programming | [Open](https://saharshkumar7.github.io/freelunch/) · [Code](https://github.com/saharshkumar7/freelunch) |
